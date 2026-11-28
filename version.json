@@ -1,8 +1,8 @@
 {
-    "version":  "2026.11.29-0500",
-    "commit":  "942626d",
-    "builtUtc":  "2026-11-28T22:00:11.1823662Z",
-    "notes":  "Вкладки не дёргаются туда-сюда, пока валютная вкладка не принимает базу; в логе отказа видно, чем занята вкладка",
+    "version":  "2026.11.29-0543",
+    "commit":  "27dd230",
+    "builtUtc":  "2026-11-28T22:43:23.9772820Z",
+    "notes":  "Follow не уходит от квестового предмета или объекта, пока не кликнет (если лидер не убежал дальше 3000), а после клика сразу отходит и не загораживает проход",
     "localBuild":  false,
     "files":  [
                   {
@@ -12,7 +12,7 @@
                   },
                   {
                       "path":  "Compiled/ClusterCraftPlugin/ClusterCraftPlugin.dll",
-                      "sha256":  "0FEB6F03C9B882FA9577808643901F5652A74212ED6DA435FFDE42F7F0F9A165",
+                      "sha256":  "7540E33E52D47AE8A69FAB2DFA7B620B1CDEDD569E8F1A4401BC322040AAB7A1",
                       "size":  93184
                   },
                   {
@@ -22,7 +22,7 @@
                   },
                   {
                       "path":  "Compiled/ClusterMoverPlugin/ClusterMoverPlugin.dll",
-                      "sha256":  "062303A2B26FA8A52309CB36AF5F647DF2BF59661069544925DD04BCC1754AF7",
+                      "sha256":  "BDE73E947A2073C48C51867B902934641A812A8278DD478E462F2E72847F41ED",
                       "size":  78848
                   },
                   {
@@ -32,8 +32,8 @@
                   },
                   {
                       "path":  "Compiled/FollowerPlugin/FollowerPlugin.dll",
-                      "sha256":  "B5EDAE8E18BD2B7F48FCDEB489FC55224A368672A1A8F5B725FAC4D12232468F",
-                      "size":  220160
+                      "sha256":  "9B6D03FED18FDA64E1EB258E35F025CD58516B9353515716A8236A801418B95A",
+                      "size":  222720
                   },
                   {
                       "path":  "Compiled/GhostflameHighlighterPlugin/GhostflameHighlighterPlugin.deps.json",
@@ -42,7 +42,7 @@
                   },
                   {
                       "path":  "Compiled/GhostflameHighlighterPlugin/GhostflameHighlighterPlugin.dll",
-                      "sha256":  "9843E4C343EBA7A8DBD00EB78540A2CDAF3F5CB019EF89A43B38762D5028349F",
+                      "sha256":  "EC479FE8E4D4F8E244FD852FA8A0F3FD65668F822DFD0F4D81113D906AA148ED",
                       "size":  135168
                   },
                   {
@@ -52,7 +52,7 @@
                   },
                   {
                       "path":  "Compiled/MarketBuyerPlugin/MarketBuyerPlugin.dll",
-                      "sha256":  "65996D0BC329A138D771C1E165C7720228F68A79EB7B41A684AFC03C3EB27035",
+                      "sha256":  "6F29B887D0BB307ECA2EB1A2D4078B0EC35D0BFF5527C1FBA50D709FC6C924EB",
                       "size":  83456
                   },
                   {
@@ -62,7 +62,7 @@
                   },
                   {
                       "path":  "Compiled/OrchestratorPlugin/OrchestratorPlugin.dll",
-                      "sha256":  "772A10325AF7EFEAD5798424E6DB008ABAF554A61347570A1593FB9CD5D362A8",
+                      "sha256":  "501DB01A421B60BD0D4C203A185E7E815F82AF576240D29B2D9B4DC68472912A",
                       "size":  154112
                   },
                   {
@@ -72,7 +72,7 @@
                   },
                   {
                       "path":  "Compiled/PassiveTreePlugin/PassiveTreePlugin.dll",
-                      "sha256":  "0240265B5B7E91E5CE6A1CD18B4F86A0944F714A6794E4CE63935C06FB5A6D86",
+                      "sha256":  "786F794F787589A11F80485F585AF8D7775834FD7AE5341EA8EDB22D19832904",
                       "size":  46592
                   },
                   {
@@ -82,7 +82,7 @@
                   },
                   {
                       "path":  "Compiled/PricerPlugin/PricerPlugin.dll",
-                      "sha256":  "B1CA1560A4FE3537B031CE9F8E06B2BA539E58CEB90AE0A88EA1DD9755FEBC70",
+                      "sha256":  "DB3DE79626DBD436D4FCAF6EA1B03CEB7330BD76357C55B6B12F32A69CAF7D44",
                       "size":  254976
                   },
                   {
@@ -92,7 +92,7 @@
                   },
                   {
                       "path":  "Core/SpeedAutoCraft.Core.dll",
-                      "sha256":  "2D29718E1992D1D4D13C67CA962106B681E441ED85083B71CA6EFFC691B88551",
+                      "sha256":  "E4772EF7D704BC5663B3D592A68424D5C19F755F3A527453E098DB41213A51F2",
                       "size":  628224
                   }
               ]
