@@ -1,8 +1,8 @@
 {
-    "version":  "2026.11.28-0154",
-    "commit":  "184d9ee",
-    "builtUtc":  "2026-11-27T18:54:10.4980296Z",
-    "notes":  "Бот не держит кластер в руке: Pricer и Mover кладут предмет с курсора в рюкзак вместо ПКМ, Mover видит занятую руку в любом состоянии курсора и не принимает это за отказ валютной вкладки",
+    "version":  "2026.11.29-0500",
+    "commit":  "942626d",
+    "builtUtc":  "2026-11-28T22:00:11.1823662Z",
+    "notes":  "Вкладки не дёргаются туда-сюда, пока валютная вкладка не принимает базу; в логе отказа видно, чем занята вкладка",
     "localBuild":  false,
     "files":  [
                   {
@@ -12,8 +12,8 @@
                   },
                   {
                       "path":  "Compiled/ClusterCraftPlugin/ClusterCraftPlugin.dll",
-                      "sha256":  "B42BBAE6F738F5E73D00B18EF395C6E5BED90EB3648370E0F6D770131C13FEFF",
-                      "size":  92160
+                      "sha256":  "0FEB6F03C9B882FA9577808643901F5652A74212ED6DA435FFDE42F7F0F9A165",
+                      "size":  93184
                   },
                   {
                       "path":  "Compiled/ClusterMoverPlugin/ClusterMoverPlugin.deps.json",
@@ -22,8 +22,8 @@
                   },
                   {
                       "path":  "Compiled/ClusterMoverPlugin/ClusterMoverPlugin.dll",
-                      "sha256":  "BDBB10DFD02E01B99C4F91277025E4E8CABDF096FD7292538DA18DCEA19F4D98",
-                      "size":  77824
+                      "sha256":  "062303A2B26FA8A52309CB36AF5F647DF2BF59661069544925DD04BCC1754AF7",
+                      "size":  78848
                   },
                   {
                       "path":  "Compiled/FollowerPlugin/FollowerPlugin.deps.json",
@@ -32,7 +32,7 @@
                   },
                   {
                       "path":  "Compiled/FollowerPlugin/FollowerPlugin.dll",
-                      "sha256":  "7AC1E54B1B8957CF1FE321059D65F53903E14D99A87068E3EE677EE90646368B",
+                      "sha256":  "B5EDAE8E18BD2B7F48FCDEB489FC55224A368672A1A8F5B725FAC4D12232468F",
                       "size":  220160
                   },
                   {
@@ -42,7 +42,7 @@
                   },
                   {
                       "path":  "Compiled/GhostflameHighlighterPlugin/GhostflameHighlighterPlugin.dll",
-                      "sha256":  "0E918D8F6355099212C0FA0AC79B8F9563B1976DD8F8B61F70680F91B2AD8A84",
+                      "sha256":  "9843E4C343EBA7A8DBD00EB78540A2CDAF3F5CB019EF89A43B38762D5028349F",
                       "size":  135168
                   },
                   {
@@ -52,7 +52,7 @@
                   },
                   {
                       "path":  "Compiled/MarketBuyerPlugin/MarketBuyerPlugin.dll",
-                      "sha256":  "5A284E3F628EB0E75B0C84BE274CD880FC91BAA1BD64F2CBDAFD82FF0C73C5B5",
+                      "sha256":  "65996D0BC329A138D771C1E165C7720228F68A79EB7B41A684AFC03C3EB27035",
                       "size":  83456
                   },
                   {
@@ -62,7 +62,7 @@
                   },
                   {
                       "path":  "Compiled/OrchestratorPlugin/OrchestratorPlugin.dll",
-                      "sha256":  "15DD3D2672A56E667AFD464BFAC260A942ECE808C96E5399D71540A5DD926CD5",
+                      "sha256":  "772A10325AF7EFEAD5798424E6DB008ABAF554A61347570A1593FB9CD5D362A8",
                       "size":  154112
                   },
                   {
@@ -72,7 +72,7 @@
                   },
                   {
                       "path":  "Compiled/PassiveTreePlugin/PassiveTreePlugin.dll",
-                      "sha256":  "1FE6C8710CFF6130BCFF94A8C4602B82E3D6D11655F1AC66B30BB76872F467A4",
+                      "sha256":  "0240265B5B7E91E5CE6A1CD18B4F86A0944F714A6794E4CE63935C06FB5A6D86",
                       "size":  46592
                   },
                   {
@@ -82,8 +82,8 @@
                   },
                   {
                       "path":  "Compiled/PricerPlugin/PricerPlugin.dll",
-                      "sha256":  "5EC02F414341B2F893EB12D009FC7660070EDEA701C22B4BC256B0A254AA29ED",
-                      "size":  253440
+                      "sha256":  "B1CA1560A4FE3537B031CE9F8E06B2BA539E58CEB90AE0A88EA1DD9755FEBC70",
+                      "size":  254976
                   },
                   {
                       "path":  "Compiled/PricerPlugin/trade_stats.json",
@@ -92,8 +92,8 @@
                   },
                   {
                       "path":  "Core/SpeedAutoCraft.Core.dll",
-                      "sha256":  "30A434E7C75F686D226A72602393C9C7B33ACC55FFD7D093FF23648E1D3004AB",
-                      "size":  619008
+                      "sha256":  "2D29718E1992D1D4D13C67CA962106B681E441ED85083B71CA6EFFC691B88551",
+                      "size":  628224
                   }
               ]
 }
