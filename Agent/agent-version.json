@@ -1,7 +1,7 @@
 {
-    "version":  "2026.11.29-0543",
-    "commit":  "27dd230",
-    "builtUtc":  "2026-11-28T22:43:25.1709675Z",
+    "version":  "2026.11.29-0731",
+    "commit":  "c05d5d8",
+    "builtUtc":  "2026-11-29T00:31:20.3451448Z",
     "notes":  "",
     "localBuild":  false,
     "files":  [
@@ -12,7 +12,7 @@
                   },
                   {
                       "path":  "Agent/SpeedAutoCraft.Agent.exe",
-                      "sha256":  "8F166CD62CE5920C0D0175A9E943DCAF4910ED55340955CF0D155B43CFBF1BF0",
+                      "sha256":  "E29EED7E6C80CE29362798C72F2F23500FC7A46DFFD553091E3E2FDDE6AB6A77",
                       "size":  1622320
                   }
               ]
