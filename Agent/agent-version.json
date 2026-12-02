@@ -1,18 +1,18 @@
 {
-    "version":  "2026.11.29-0731",
-    "commit":  "c05d5d8",
-    "builtUtc":  "2026-11-29T00:31:20.3451448Z",
+    "version":  "2026.12.02-2020",
+    "commit":  "7ef0aac",
+    "builtUtc":  "2026-12-02T13:20:57.0434058Z",
     "notes":  "",
     "localBuild":  false,
     "files":  [
                   {
                       "path":  "Agent/agent.example.json",
-                      "sha256":  "43B928588D896C82C3FCBF25EFD34818A68B602D422AD02E82634AB012C6640F",
-                      "size":  412
+                      "sha256":  "4C52CF42CFA87E9D576ED86AB662B2E6FE9D7EBA938AEE3C2455580B3AA41F93",
+                      "size":  424
                   },
                   {
                       "path":  "Agent/SpeedAutoCraft.Agent.exe",
-                      "sha256":  "E29EED7E6C80CE29362798C72F2F23500FC7A46DFFD553091E3E2FDDE6AB6A77",
+                      "sha256":  "3A7CF18ADFB7CEBB9FE994440ED970B5AFB422FAA96F765AA583FF2B8BEDF861",
                       "size":  1622320
                   }
               ]

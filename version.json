@@ -1,8 +1,8 @@
 {
-    "version":  "2026.11.29-0731",
-    "commit":  "c05d5d8",
-    "builtUtc":  "2026-11-29T00:31:19.0621865Z",
-    "notes":  "Follow сразу идёт в переход внутри зоны, которым ушёл лидер (лестницы, проходы), а не открывает сначала двери",
+    "version":  "2026.12.02-2020",
+    "commit":  "7ef0aac",
+    "builtUtc":  "2026-12-02T13:20:55.8297205Z",
+    "notes":  "Крафт для продажи признаёт кластер готовым только на своей базе: база под текущий крафт больше не пропускается как «готовая» из-за чужого крафта с той же комбинацией. Mover пишет в лог, какой крафт признал кластер готовым.",
     "localBuild":  false,
     "files":  [
                   {
@@ -12,7 +12,7 @@
                   },
                   {
                       "path":  "Compiled/ClusterCraftPlugin/ClusterCraftPlugin.dll",
-                      "sha256":  "2342588828E8413ADB654F2A8EA5FDBDE8BA66F10EC9D0FC134C65D14437D10C",
+                      "sha256":  "A12343919A1D3D28A6CF7169A7B14BAF8EEA100772EA95A1FE97DC20DB307B6C",
                       "size":  93184
                   },
                   {
@@ -22,8 +22,8 @@
                   },
                   {
                       "path":  "Compiled/ClusterMoverPlugin/ClusterMoverPlugin.dll",
-                      "sha256":  "AE8819FF76CD4E57D3D84AF034793BFD2E1640D903BE211930555A0D4C060727",
-                      "size":  78848
+                      "sha256":  "3473F33EAC62DABBEC9DF9C3E61F938903E616578367AA9B74C4CB0EF2670105",
+                      "size":  79360
                   },
                   {
                       "path":  "Compiled/FollowerPlugin/FollowerPlugin.deps.json",
@@ -32,7 +32,7 @@
                   },
                   {
                       "path":  "Compiled/FollowerPlugin/FollowerPlugin.dll",
-                      "sha256":  "DF10B369CE85F09013A18E043F77D243C81BACA233A042C10417B91B442735EE",
+                      "sha256":  "CF5E43A0EE39B41F846BAB4169BEED2546F18D113AD8166220BBACAC41364E98",
                       "size":  222720
                   },
                   {
@@ -42,7 +42,7 @@
                   },
                   {
                       "path":  "Compiled/GhostflameHighlighterPlugin/GhostflameHighlighterPlugin.dll",
-                      "sha256":  "3F80CF3A1CCBB3788524FCB11145F0360C79B77F2CB4D94CAA013B44D45D2578",
+                      "sha256":  "583B06E6F9C99BA1294922D69C7BEE0D332BF72AC6010ACA777950F2CC548866",
                       "size":  135168
                   },
                   {
@@ -52,7 +52,7 @@
                   },
                   {
                       "path":  "Compiled/MarketBuyerPlugin/MarketBuyerPlugin.dll",
-                      "sha256":  "8B0996763B8F0A653FA627CD5B28A1CB764BC349B91F39089F0150AF1713D502",
+                      "sha256":  "3AF47455920850169090E69F09F0C47CD1C83BD0769F2F14F1A0F8A15FEA0B36",
                       "size":  83456
                   },
                   {
@@ -62,7 +62,7 @@
                   },
                   {
                       "path":  "Compiled/OrchestratorPlugin/OrchestratorPlugin.dll",
-                      "sha256":  "692BAB2621A1CABE2A89B89ACC2ED6A8916075BA96974DC99C34F8079F303D81",
+                      "sha256":  "FE4AC208A3C555BFE2A8DFAC3DF2C47F4028E2EA9D70938FEDF0A7015A48B121",
                       "size":  154112
                   },
                   {
@@ -72,7 +72,7 @@
                   },
                   {
                       "path":  "Compiled/PassiveTreePlugin/PassiveTreePlugin.dll",
-                      "sha256":  "13B99751ECB000EBD1F9AC6365E596FCAEC8D1E074B328D7006960BE081FC212",
+                      "sha256":  "5465A514368C35D3D22EFD4A2C78C1DFCB06D6BBA1D877D3B67A738A5506C011",
                       "size":  46592
                   },
                   {
@@ -82,8 +82,8 @@
                   },
                   {
                       "path":  "Compiled/PricerPlugin/PricerPlugin.dll",
-                      "sha256":  "E800E732B3E0BA2D80795A2BA58149F4852ADC0366079B08D3CF0D3C9AF3D1DC",
-                      "size":  254976
+                      "sha256":  "DF220404F24FADFB864E3D03DF5E516A13AED1D9E983175FEE5BC7A2205B7DB8",
+                      "size":  254464
                   },
                   {
                       "path":  "Compiled/PricerPlugin/trade_stats.json",
@@ -92,8 +92,8 @@
                   },
                   {
                       "path":  "Core/SpeedAutoCraft.Core.dll",
-                      "sha256":  "EEA1AE5F1DC6B4B762337E514128D0326A8DD82E3676D2CD6C141F99ABAC816E",
-                      "size":  628224
+                      "sha256":  "9AE1A1C1F38CAA4CF0DD2B53CCAD32B8CAB15BA568C7520250F023719A246B58",
+                      "size":  631808
                   }
               ]
 }
