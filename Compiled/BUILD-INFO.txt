@@ -1,7 +1,7 @@
 SpeedAutoCraft plugins - build info
 
-Built           : 2026-12-02 20:20
-Git commit      : 7ef0aac
+Built           : 2026-12-04 12:53
+Git commit      : aa806a7
 
 Compiled against this ExileCore build:
   ExileCore.dll size    : 5906432 bytes
