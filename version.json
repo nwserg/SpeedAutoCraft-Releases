@@ -1,8 +1,8 @@
 {
-    "version":  "2026.12.04-1459",
-    "commit":  "c1a67a4",
-    "builtUtc":  "2026-12-04T07:59:54.2846885Z",
-    "notes":  "Кабинет: шкала заполненности вкладок Faustus; страница цен: столбец «В наличии» по вариациям",
+    "version":  "2026.12.05-1354",
+    "commit":  "589178b",
+    "builtUtc":  "2026-12-05T06:54:16.4323830Z",
+    "notes":  "Консоль в кабинете может открываться от имени администратора",
     "localBuild":  false,
     "files":  [
                   {
@@ -12,7 +12,7 @@
                   },
                   {
                       "path":  "Compiled/ClusterCraftPlugin/ClusterCraftPlugin.dll",
-                      "sha256":  "52EBA28E85BA1840C08E431FE27138E0A05475F748AA856E31411B5E6FFA13F7",
+                      "sha256":  "2F425F0DD49CECE85A405D15B9BAE5DFA78F89C1593C5FFFCD0D8CD2C658C85B",
                       "size":  93184
                   },
                   {
@@ -22,7 +22,7 @@
                   },
                   {
                       "path":  "Compiled/ClusterMoverPlugin/ClusterMoverPlugin.dll",
-                      "sha256":  "1E4AD11A55C5E3E6624C26579AF1D957B6613ADBEB8EB8CC02EBBE7F534766E2",
+                      "sha256":  "0B4979DEA0F2754872E5BF1D4DE5D0DD17D6FE543239F559BC63264E0CCB5584",
                       "size":  79360
                   },
                   {
@@ -32,7 +32,7 @@
                   },
                   {
                       "path":  "Compiled/FollowerPlugin/FollowerPlugin.dll",
-                      "sha256":  "BE53C57779B46D82C3E5E83B8A78DCD12CC337D9EE8B17EFD8CA6F2DCC17EB1C",
+                      "sha256":  "1B85CCB5458CB92851024C6C677C6C422D36DBD94024D1FF3DCA6DE5D59A70DC",
                       "size":  222720
                   },
                   {
@@ -42,7 +42,7 @@
                   },
                   {
                       "path":  "Compiled/GhostflameHighlighterPlugin/GhostflameHighlighterPlugin.dll",
-                      "sha256":  "77ED3C15785FC120E74DA64A075EFBC74B0F8464B1637E55135A84A773411729",
+                      "sha256":  "749ED32BCEF1341EE2CC0855BD4E615CFB16E901BCC3CC05E3FFD4B210ED29E7",
                       "size":  135168
                   },
                   {
@@ -52,7 +52,7 @@
                   },
                   {
                       "path":  "Compiled/MarketBuyerPlugin/MarketBuyerPlugin.dll",
-                      "sha256":  "75A7AAB7C36386CAE81F6139D7160B66C4476F954867F65D8716E9CBCFEDB445",
+                      "sha256":  "7248F963EC5EF3ED04292B7FD412447ECA0D52FA25E67DB88620411D46A7C60C",
                       "size":  83456
                   },
                   {
@@ -62,7 +62,7 @@
                   },
                   {
                       "path":  "Compiled/OrchestratorPlugin/OrchestratorPlugin.dll",
-                      "sha256":  "0B4B340ACEF1D9B8055013AC06843B18C05D535C7F240FEA9F56DA5B8229475F",
+                      "sha256":  "B8E9C0475B17827B3C52CC9D95513476B0F016CE312B2F5418A9BB6DF2D486C2",
                       "size":  154112
                   },
                   {
@@ -72,7 +72,7 @@
                   },
                   {
                       "path":  "Compiled/PassiveTreePlugin/PassiveTreePlugin.dll",
-                      "sha256":  "57027F94AAEC1F2CAB51F4603C2BFF8D770D6FC76400452A9EBA38E11740343D",
+                      "sha256":  "8068025873D2B129B699CDAE4C8DC6EF727F7F9502F2A4F423E48785F941B276",
                       "size":  46592
                   },
                   {
@@ -82,7 +82,7 @@
                   },
                   {
                       "path":  "Compiled/PricerPlugin/PricerPlugin.dll",
-                      "sha256":  "CA063534ED581BD2124E20AF448DCEA9703EF0E804CEE22F148DED9FE95D7B29",
+                      "sha256":  "75951473D8A78F6E2274A987AE48C7F52571CCB323507387F9A031BB5761C85D",
                       "size":  262144
                   },
                   {
@@ -92,7 +92,7 @@
                   },
                   {
                       "path":  "Core/SpeedAutoCraft.Core.dll",
-                      "sha256":  "6690B8BA641522BF773468920C4970606471C45E4FCB7A3EB42847B859AB277B",
+                      "sha256":  "EEC83759878AC63BA1F7490FCCA8465717C76D0B8586F595BF1EC76303F2B179",
                       "size":  640512
                   }
               ]
